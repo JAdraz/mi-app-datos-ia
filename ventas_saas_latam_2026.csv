@@ -1,0 +1,246 @@
+id_cliente,fecha_alta,pais,canal_adquisicion,plan,descuento_pct,mrr_usd,cac_usd,meses_activo,ingresos_acumulados_usd,estado
+CUS-1001,2026-11-24,México,Referidos,Starter,0,29.0,10.37,9,261.0,Activo
+CUS-1002,2026-02-14,Chile,LinkedIn Orgánico,Starter,15,24.65,29.68,4,98.6,Activo
+CUS-1003,2026-10-07,Colombia,Meta Ads,Starter,15,24.65,88.47,2,49.3,Cancelado
+CUS-1004,2026-05-23,México,Webinar,Starter,0,29.0,9.58,6,174.0,Activo
+CUS-1005,2026-11-06,México,LinkedIn Orgánico,Pro,10,71.1,26.12,5,355.5,Activo
+CUS-1006,2026-11-18,Chile,Webinar,Pro,0,79.0,19.98,5,395.0,Activo
+CUS-1007,2026-02-10,Argentina,Webinar,Starter,10,26.1,15.71,6,156.6,Activo
+CUS-1008,2026-04-18,Chile,Google Search,Pro,15,67.15,24.36,4,268.6,Activo
+CUS-1009,2026-03-25,Colombia,Meta Ads,Business,15,169.15,79.41,1,169.15,Cancelado
+CUS-1010,2026-04-28,Argentina,Referidos,Starter,10,26.1,9.13,8,208.8,Activo
+CUS-1011,2026-07-22,Perú,Google Search,Starter,15,24.65,26.61,5,123.25,Activo
+CUS-1012,2026-10-27,Colombia,Google Search,Starter,0,29.0,54.91,2,58.0,Activo
+CUS-1013,2026-01-25,Argentina,LinkedIn Orgánico,Starter,15,24.65,44.46,7,172.55,Activo
+CUS-1014,2026-11-02,Perú,Google Search,Business,0,199.0,50.41,2,398.0,Activo
+CUS-1015,2026-10-02,Argentina,Referidos,Starter,0,29.0,12.99,5,145.0,Activo
+CUS-1016,2026-09-14,Argentina,Meta Ads,Starter,15,24.65,76.27,3,73.95,Activo
+CUS-1017,2026-10-04,Perú,Webinar,Business,10,179.1,18.18,6,1074.6,Activo
+CUS-1018,2026-06-07,México,Meta Ads,Pro,30,55.3,48.94,3,165.9,Cancelado
+CUS-1019,2026-03-06,México,Meta Ads,Pro,30,55.3,58.25,3,165.9,Cancelado
+CUS-1020,2026-04-13,Chile,Meta Ads,Pro,30,55.3,63.67,4,221.2,Activo
+CUS-1021,2026-02-02,Colombia,Google Search,Starter,0,29.0,29.27,1,29.0,Activo
+CUS-1022,2026-04-28,México,LinkedIn Orgánico,Starter,10,26.1,38.97,4,104.4,Activo
+CUS-1023,2026-10-04,México,Webinar,Pro,10,71.1,16.04,4,284.4,Activo
+CUS-1024,2026-02-18,México,Meta Ads,Starter,0,29.0,68.35,3,87.0,Cancelado
+CUS-1025,2026-02-20,México,Referidos,Pro,0,79.0,9.86,8,632.0,Activo
+CUS-1026,2026-03-13,Colombia,Meta Ads,Starter,30,20.3,91.16,3,60.9,Cancelado
+CUS-1027,2026-02-20,México,Webinar,Business,0,199.0,24.47,8,1592.0,Activo
+CUS-1028,2026-09-04,México,Meta Ads,Starter,30,20.3,63.95,8,162.4,Activo
+CUS-1029,2026-05-27,Colombia,Webinar,Business,10,179.1,17.45,5,895.5,Activo
+CUS-1030,2026-04-22,Perú,Google Search,Pro,0,79.0,46.68,8,632.0,Activo
+CUS-1031,2026-09-15,Perú,Google Search,Starter,0,29.0,38.76,2,58.0,Activo
+CUS-1032,2026-05-01,Colombia,Webinar,Pro,0,79.0,17.84,7,553.0,Activo
+CUS-1033,2026-10-26,Chile,Meta Ads,Starter,25,21.75,78.49,7,152.25,Activo
+CUS-1034,2026-03-09,Chile,Meta Ads,Starter,0,29.0,82.59,10,290.0,Activo
+CUS-1035,2026-10-16,Perú,LinkedIn Orgánico,Starter,10,26.1,30.75,1,26.1,Cancelado
+CUS-1036,2026-07-09,México,Meta Ads,Pro,0,79.0,60.13,3,237.0,Cancelado
+CUS-1037,2026-06-03,Perú,LinkedIn Orgánico,Business,0,199.0,30.73,3,597.0,Activo
+CUS-1038,2026-05-20,México,LinkedIn Orgánico,Starter,10,26.1,44.69,5,130.5,Activo
+CUS-1039,2026-01-27,México,Meta Ads,Starter,15,24.65,45.18,2,49.3,Cancelado
+CUS-1040,2026-03-24,Argentina,Google Search,Starter,0,29.0,22.32,3,87.0,Cancelado
+CUS-1041,2026-03-18,Colombia,Referidos,Pro,0,79.0,10.52,6,474.0,Activo
+CUS-1042,2026-01-21,Perú,LinkedIn Orgánico,Starter,15,24.65,25.39,2,49.3,Cancelado
+CUS-1043,2026-11-14,Argentina,Webinar,Starter,0,29.0,10.76,1,29.0,Activo
+CUS-1044,2026-04-02,Chile,Meta Ads,Business,15,169.15,85.11,2,338.3,Activo
+CUS-1045,2026-07-15,Argentina,Webinar,Starter,10,26.1,21.88,4,104.4,Activo
+CUS-1046,2026-04-25,México,LinkedIn Orgánico,Starter,10,26.1,50.52,9,234.9,Activo
+CUS-1047,2026-07-24,Chile,Referidos,Starter,10,26.1,8.47,5,130.5,Activo
+CUS-1048,2026-01-20,México,Meta Ads,Pro,0,79.0,60.68,10,790.0,Activo
+CUS-1049,2026-04-08,México,Google Search,Starter,15,24.65,52.54,11,271.15,Activo
+CUS-1050,2026-04-11,Colombia,LinkedIn Orgánico,Pro,10,71.1,32.9,2,142.2,Activo
+CUS-1051,2026-06-03,Colombia,Google Search,Starter,15,24.65,45.01,7,172.55,Activo
+CUS-1052,2026-07-14,Chile,Webinar,Pro,0,79.0,13.12,4,316.0,Activo
+CUS-1053,2026-08-09,Argentina,Google Search,Starter,15,24.65,36.58,8,197.2,Activo
+CUS-1054,2026-03-28,Chile,Meta Ads,Pro,0,79.0,75.96,1,79.0,Cancelado
+CUS-1055,2026-06-08,México,LinkedIn Orgánico,Starter,10,26.1,30.08,2,52.2,Activo
+CUS-1056,2026-08-22,Colombia,Google Search,Starter,10,26.1,44.98,3,78.3,Activo
+CUS-1057,2026-01-03,Perú,Webinar,Business,0,199.0,21.23,9,1791.0,Activo
+CUS-1058,2026-08-26,México,Meta Ads,Business,30,139.3,67.82,3,417.9,Cancelado
+CUS-1059,2026-11-01,México,Referidos,Starter,10,26.1,21.86,9,234.9,Activo
+CUS-1060,2026-08-17,Perú,Referidos,Pro,0,79.0,12.41,5,395.0,Activo
+CUS-1061,2026-09-24,Colombia,Meta Ads,Starter,15,24.65,80.68,6,147.9,Activo
+CUS-1062,2026-10-04,México,LinkedIn Orgánico,Starter,0,29.0,27.04,7,203.0,Activo
+CUS-1063,2026-06-19,Colombia,Meta Ads,Starter,0,29.0,66.01,3,87.0,Cancelado
+CUS-1064,2026-07-14,Colombia,Webinar,Starter,10,26.1,14.63,9,234.9,Activo
+CUS-1065,2026-11-05,Perú,Meta Ads,Starter,30,20.3,69.28,11,223.3,Activo
+CUS-1066,2026-07-27,Chile,Referidos,Business,0,199.0,24.67,10,1990.0,Activo
+CUS-1067,2026-10-16,Chile,LinkedIn Orgánico,Starter,0,29.0,50.61,7,203.0,Activo
+CUS-1068,2026-06-17,México,Meta Ads,Pro,30,55.3,63.96,2,110.6,Activo
+CUS-1069,2026-08-29,México,Google Search,Business,15,169.15,33.55,11,1860.65,Activo
+CUS-1070,2026-01-21,Argentina,Webinar,Starter,0,29.0,8.35,8,232.0,Activo
+CUS-1071,2026-02-28,Chile,LinkedIn Orgánico,Pro,0,79.0,47.31,2,158.0,Activo
+CUS-1072,2026-03-25,Perú,LinkedIn Orgánico,Starter,15,24.65,32.29,2,49.3,Cancelado
+CUS-1073,2026-07-23,Perú,LinkedIn Orgánico,Pro,0,79.0,49.41,5,395.0,Activo
+CUS-1074,2026-11-04,Argentina,Referidos,Pro,10,71.1,8.7,2,142.2,Activo
+CUS-1075,2026-09-17,Chile,LinkedIn Orgánico,Starter,10,26.1,38.18,3,78.3,Cancelado
+CUS-1076,2026-08-24,Chile,Meta Ads,Pro,25,59.25,93.27,3,177.75,Cancelado
+CUS-1077,2026-09-05,Colombia,Referidos,Pro,0,79.0,13.48,2,158.0,Activo
+CUS-1078,2026-05-23,Perú,Meta Ads,Pro,30,55.3,75.52,8,442.4,Activo
+CUS-1079,2026-06-16,México,LinkedIn Orgánico,Pro,15,67.15,33.23,5,335.75,Activo
+CUS-1080,2026-10-12,México,Webinar,Starter,10,26.1,20.24,4,104.4,Activo
+CUS-1081,2026-09-01,Chile,Meta Ads,Pro,15,67.15,49.65,4,268.6,Activo
+CUS-1082,2026-06-06,Chile,Meta Ads,Pro,25,59.25,62.19,8,474.0,Activo
+CUS-1083,2026-05-19,México,Meta Ads,Pro,15,67.15,60.78,8,537.2,Activo
+CUS-1084,2026-05-22,Chile,Webinar,Pro,0,79.0,12.81,5,395.0,Activo
+CUS-1085,2026-04-27,Colombia,Meta Ads,Pro,0,79.0,51.33,3,237.0,Cancelado
+CUS-1086,2026-05-30,Chile,LinkedIn Orgánico,Business,0,199.0,38.2,8,1592.0,Activo
+CUS-1087,2026-09-03,Colombia,LinkedIn Orgánico,Starter,10,26.1,53.06,2,52.2,Activo
+CUS-1088,2026-07-25,Colombia,Google Search,Pro,15,67.15,27.01,1,67.15,Cancelado
+CUS-1089,2026-05-08,México,Referidos,Pro,0,79.0,21.44,7,553.0,Activo
+CUS-1090,2026-08-19,Perú,Meta Ads,Pro,0,79.0,66.44,3,237.0,Cancelado
+CUS-1091,2026-02-20,Perú,LinkedIn Orgánico,Starter,0,29.0,43.79,9,261.0,Activo
+CUS-1092,2026-02-08,México,Meta Ads,Pro,0,79.0,68.5,5,395.0,Activo
+CUS-1093,2026-08-21,México,Meta Ads,Starter,15,24.65,84.56,9,221.85,Activo
+CUS-1094,2026-04-26,Chile,Webinar,Pro,0,79.0,9.21,10,790.0,Activo
+CUS-1095,2026-10-19,Perú,Meta Ads,Pro,30,55.3,60.2,3,165.9,Cancelado
+CUS-1096,2026-10-04,Colombia,LinkedIn Orgánico,Starter,10,26.1,36.26,1,26.1,Activo
+CUS-1097,2026-02-16,México,Google Search,Business,0,199.0,41.38,3,597.0,Cancelado
+CUS-1098,2026-05-18,Chile,Referidos,Starter,10,26.1,16.82,1,26.1,Cancelado
+CUS-1099,2026-10-27,Colombia,Referidos,Business,10,179.1,15.99,11,1970.1,Activo
+CUS-1100,2026-02-23,Argentina,Meta Ads,Pro,30,55.3,59.41,3,165.9,Cancelado
+CUS-1101,2026-01-19,Colombia,Meta Ads,Starter,30,20.3,93.51,1,20.3,Cancelado
+CUS-1102,2026-10-05,Colombia,LinkedIn Orgánico,Pro,10,71.1,42.55,1,71.1,Activo
+CUS-1103,2026-04-15,México,LinkedIn Orgánico,Starter,10,26.1,51.07,11,287.1,Activo
+CUS-1104,2026-11-08,Argentina,Google Search,Starter,10,26.1,22.45,2,52.2,Activo
+CUS-1105,2026-08-25,Perú,Google Search,Starter,10,26.1,52.78,5,130.5,Activo
+CUS-1106,2026-08-01,Argentina,Webinar,Starter,10,26.1,17.37,10,261.0,Activo
+CUS-1107,2026-09-18,Argentina,LinkedIn Orgánico,Starter,10,26.1,47.5,9,234.9,Activo
+CUS-1108,2026-05-17,Argentina,Meta Ads,Starter,30,20.3,74.35,2,40.6,Cancelado
+CUS-1109,2026-10-03,Colombia,Meta Ads,Pro,25,59.25,63.86,3,177.75,Cancelado
+CUS-1110,2026-05-03,Chile,Meta Ads,Pro,30,55.3,47.18,2,110.6,Cancelado
+CUS-1111,2026-07-17,Perú,Referidos,Pro,0,79.0,10.59,10,790.0,Activo
+CUS-1112,2026-06-19,Argentina,Webinar,Starter,10,26.1,16.94,3,78.3,Activo
+CUS-1113,2026-07-29,Argentina,Webinar,Starter,10,26.1,21.29,7,182.7,Activo
+CUS-1114,2026-02-11,Argentina,Webinar,Business,10,179.1,14.46,8,1432.8,Activo
+CUS-1115,2026-10-05,México,LinkedIn Orgánico,Pro,0,79.0,52.39,7,553.0,Activo
+CUS-1116,2026-02-20,Argentina,Google Search,Starter,10,26.1,27.49,1,26.1,Cancelado
+CUS-1117,2026-06-16,Argentina,Meta Ads,Starter,30,20.3,52.28,3,60.9,Activo
+CUS-1118,2026-03-29,México,Google Search,Starter,10,26.1,44.54,1,26.1,Cancelado
+CUS-1119,2026-04-29,Colombia,Meta Ads,Starter,30,20.3,45.47,3,60.9,Cancelado
+CUS-1120,2026-10-07,México,Meta Ads,Starter,30,20.3,74.38,2,40.6,Cancelado
+CUS-1121,2026-06-04,México,Meta Ads,Pro,25,59.25,56.86,5,296.25,Activo
+CUS-1122,2026-01-12,Perú,Google Search,Starter,15,24.65,40.68,1,24.65,Activo
+CUS-1123,2026-11-07,Argentina,Referidos,Business,0,199.0,21.19,6,1194.0,Activo
+CUS-1124,2026-04-23,Chile,Google Search,Pro,15,67.15,45.79,3,201.45,Activo
+CUS-1125,2026-11-18,México,Google Search,Starter,0,29.0,48.02,3,87.0,Activo
+CUS-1126,2026-02-16,Perú,Meta Ads,Starter,25,21.75,55.04,5,108.75,Activo
+CUS-1127,2026-03-26,México,Referidos,Pro,10,71.1,21.71,8,568.8,Activo
+CUS-1128,2026-02-08,México,Webinar,Business,10,179.1,20.31,3,537.3,Cancelado
+CUS-1129,2026-07-07,México,Meta Ads,Starter,25,21.75,51.18,3,65.25,Cancelado
+CUS-1130,2026-05-15,Chile,Referidos,Business,0,199.0,9.84,10,1990.0,Activo
+CUS-1131,2026-10-15,Colombia,Google Search,Pro,10,71.1,42.97,2,142.2,Cancelado
+CUS-1132,2026-07-29,México,LinkedIn Orgánico,Starter,0,29.0,54.87,9,261.0,Activo
+CUS-1133,2026-03-11,Colombia,Meta Ads,Business,30,139.3,79.82,3,417.9,Cancelado
+CUS-1134,2026-03-21,Perú,Google Search,Business,10,179.1,42.32,6,1074.6,Activo
+CUS-1135,2026-04-22,Colombia,Webinar,Business,10,179.1,9.69,11,1970.1,Activo
+CUS-1136,2026-07-03,México,Meta Ads,Business,30,139.3,92.45,4,557.2,Activo
+CUS-1137,2026-11-25,Chile,Webinar,Starter,0,29.0,13.67,4,116.0,Activo
+CUS-1138,2026-02-05,Argentina,Google Search,Pro,0,79.0,48.83,3,237.0,Activo
+CUS-1139,2026-11-02,México,Webinar,Starter,10,26.1,10.21,2,52.2,Activo
+CUS-1140,2026-01-14,México,Meta Ads,Pro,0,79.0,74.44,1,79.0,Activo
+CUS-1141,2026-03-06,Argentina,Google Search,Pro,10,71.1,37.72,2,142.2,Activo
+CUS-1142,2026-08-20,Colombia,Webinar,Starter,10,26.1,21.31,1,26.1,Activo
+CUS-1143,2026-02-01,Perú,Referidos,Starter,10,26.1,9.84,2,52.2,Activo
+CUS-1144,2026-06-14,Chile,LinkedIn Orgánico,Starter,15,24.65,42.89,7,172.55,Activo
+CUS-1145,2026-11-02,Colombia,Meta Ads,Pro,0,79.0,49.96,3,237.0,Cancelado
+CUS-1146,2026-10-10,Chile,LinkedIn Orgánico,Pro,10,71.1,29.54,2,142.2,Cancelado
+CUS-1147,2026-08-01,Chile,Meta Ads,Starter,15,24.65,57.74,2,49.3,Cancelado
+CUS-1148,2026-02-04,México,LinkedIn Orgánico,Starter,10,26.1,46.57,3,78.3,Cancelado
+CUS-1149,2026-01-31,Chile,Google Search,Starter,10,26.1,26.03,2,52.2,Cancelado
+CUS-1150,2026-01-27,Perú,Google Search,Starter,0,29.0,41.07,8,232.0,Activo
+CUS-1151,2026-04-25,Argentina,Meta Ads,Pro,25,59.25,50.74,7,414.75,Activo
+CUS-1152,2026-10-15,Perú,Referidos,Pro,0,79.0,18.93,11,869.0,Activo
+CUS-1153,2026-05-17,México,Meta Ads,Pro,25,59.25,91.08,3,177.75,Activo
+CUS-1154,2026-10-17,Chile,LinkedIn Orgánico,Pro,0,79.0,54.07,4,316.0,Activo
+CUS-1155,2026-07-12,Colombia,Meta Ads,Starter,0,29.0,81.08,1,29.0,Cancelado
+CUS-1156,2026-03-22,Argentina,LinkedIn Orgánico,Starter,10,26.1,36.62,8,208.8,Activo
+CUS-1157,2026-08-01,México,Referidos,Starter,10,26.1,15.31,10,261.0,Activo
+CUS-1158,2026-09-07,Colombia,Meta Ads,Starter,0,29.0,94.22,5,145.0,Activo
+CUS-1159,2026-04-19,Argentina,Referidos,Starter,10,26.1,10.04,3,78.3,Activo
+CUS-1160,2026-03-08,Colombia,Google Search,Pro,10,71.1,49.5,1,71.1,Activo
+CUS-1161,2026-08-12,México,Webinar,Business,10,179.1,17.79,7,1253.7,Activo
+CUS-1162,2026-05-29,México,LinkedIn Orgánico,Starter,15,24.65,48.44,6,147.9,Activo
+CUS-1163,2026-02-15,Colombia,LinkedIn Orgánico,Starter,0,29.0,35.21,5,145.0,Activo
+CUS-1164,2026-06-23,México,Referidos,Starter,0,29.0,18.76,6,174.0,Activo
+CUS-1165,2026-06-29,Chile,Referidos,Pro,0,79.0,12.02,3,237.0,Activo
+CUS-1166,2026-11-05,México,Referidos,Starter,10,26.1,24.17,10,261.0,Activo
+CUS-1167,2026-10-24,Colombia,Webinar,Pro,10,71.1,18.8,11,782.1,Activo
+CUS-1168,2026-06-11,México,LinkedIn Orgánico,Starter,10,26.1,31.99,6,156.6,Activo
+CUS-1169,2026-09-17,México,Meta Ads,Starter,25,21.75,63.44,2,43.5,Activo
+CUS-1170,2026-11-11,Chile,Meta Ads,Pro,0,79.0,92.71,10,790.0,Activo
+CUS-1171,2026-04-07,Colombia,Meta Ads,Starter,0,29.0,48.09,2,58.0,Cancelado
+CUS-1172,2026-02-13,Colombia,LinkedIn Orgánico,Starter,10,26.1,36.45,10,261.0,Activo
+CUS-1173,2026-03-23,Colombia,Webinar,Starter,0,29.0,21.17,11,319.0,Activo
+CUS-1174,2026-06-21,México,LinkedIn Orgánico,Pro,15,67.15,31.38,3,201.45,Cancelado
+CUS-1175,2026-03-18,Colombia,Google Search,Starter,15,24.65,33.54,7,172.55,Activo
+CUS-1176,2026-03-08,Chile,Webinar,Starter,10,26.1,14.4,11,287.1,Activo
+CUS-1177,2026-09-27,México,Google Search,Pro,10,71.1,22.6,4,284.4,Activo
+CUS-1178,2026-06-24,Perú,Meta Ads,Starter,0,29.0,51.88,2,58.0,Activo
+CUS-1179,2026-09-17,Argentina,Referidos,Business,10,179.1,8.64,10,1791.0,Activo
+CUS-1180,2026-03-09,Chile,LinkedIn Orgánico,Starter,15,24.65,44.86,1,24.65,Cancelado
+CUS-1181,2026-08-13,México,Meta Ads,Pro,25,59.25,93.48,2,118.5,Cancelado
+CUS-1182,2026-04-30,Colombia,Meta Ads,Pro,15,67.15,68.45,10,671.5,Activo
+CUS-1183,2026-08-14,Colombia,Meta Ads,Starter,15,24.65,71.37,3,73.95,Cancelado
+CUS-1184,2026-03-12,Argentina,LinkedIn Orgánico,Pro,0,79.0,34.25,9,711.0,Activo
+CUS-1185,2026-03-05,México,Referidos,Starter,0,29.0,23.39,2,58.0,Activo
+CUS-1186,2026-04-24,Argentina,Webinar,Business,10,179.1,15.05,4,716.4,Activo
+CUS-1187,2026-07-17,Perú,Meta Ads,Starter,25,21.75,91.54,1,21.75,Cancelado
+CUS-1188,2026-01-20,México,Referidos,Pro,10,71.1,10.36,1,71.1,Activo
+CUS-1189,2026-02-10,México,LinkedIn Orgánico,Starter,15,24.65,53.03,2,49.3,Activo
+CUS-1190,2026-05-28,México,LinkedIn Orgánico,Starter,15,24.65,43.09,2,49.3,Activo
+CUS-1191,2026-09-13,Chile,LinkedIn Orgánico,Pro,0,79.0,29.98,1,79.0,Activo
+CUS-1192,2026-11-11,Colombia,Google Search,Starter,15,24.65,44.05,1,24.65,Cancelado
+CUS-1193,2026-09-27,Colombia,Referidos,Pro,10,71.1,8.35,7,497.7,Activo
+CUS-1194,2026-07-11,México,LinkedIn Orgánico,Pro,15,67.15,33.38,2,134.3,Activo
+CUS-1195,2026-10-25,Chile,Meta Ads,Starter,15,24.65,72.3,3,73.95,Cancelado
+CUS-1196,2026-08-26,Perú,Meta Ads,Starter,30,20.3,51.74,4,81.2,Activo
+CUS-1197,2026-01-23,Argentina,Webinar,Starter,10,26.1,13.27,3,78.3,Cancelado
+CUS-1198,2026-08-31,México,Referidos,Starter,0,29.0,14.07,6,174.0,Activo
+CUS-1199,2026-05-20,México,Meta Ads,Business,30,139.3,82.17,3,417.9,Activo
+CUS-1200,2026-09-12,Chile,Meta Ads,Pro,0,79.0,58.34,1,79.0,Cancelado
+CUS-1201,2026-08-09,Chile,Referidos,Pro,0,79.0,13.46,5,395.0,Activo
+CUS-1202,2026-06-06,Colombia,Google Search,Starter,10,26.1,36.65,6,156.6,Activo
+CUS-1203,2026-11-11,Perú,Meta Ads,Business,0,199.0,92.4,2,398.0,Cancelado
+CUS-1204,2026-07-06,Colombia,Referidos,Starter,10,26.1,8.53,2,52.2,Activo
+CUS-1205,2026-05-01,Argentina,Meta Ads,Starter,15,24.65,73.36,2,49.3,Cancelado
+CUS-1206,2026-07-10,Colombia,LinkedIn Orgánico,Starter,10,26.1,34.11,4,104.4,Activo
+CUS-1207,2026-02-28,México,LinkedIn Orgánico,Pro,0,79.0,52.15,5,395.0,Activo
+CUS-1208,2026-08-17,México,Google Search,Pro,0,79.0,54.95,2,158.0,Activo
+CUS-1209,2026-08-20,México,Google Search,Business,10,179.1,48.75,2,358.2,Activo
+CUS-1210,2026-10-09,Colombia,Webinar,Business,0,199.0,20.1,9,1791.0,Activo
+CUS-1211,2026-04-25,México,LinkedIn Orgánico,Starter,0,29.0,48.08,10,290.0,Activo
+CUS-1212,2026-07-08,Colombia,Webinar,Starter,0,29.0,23.03,8,232.0,Activo
+CUS-1213,2026-09-27,Colombia,Meta Ads,Pro,25,59.25,51.27,2,118.5,Cancelado
+CUS-1214,2026-08-27,Chile,Meta Ads,Business,15,169.15,84.01,1,169.15,Cancelado
+CUS-1215,2026-08-10,Colombia,Webinar,Business,10,179.1,16.81,6,1074.6,Activo
+CUS-1216,2026-04-26,Colombia,Webinar,Business,10,179.1,22.38,9,1611.9,Activo
+CUS-1217,2026-05-21,México,Meta Ads,Pro,15,67.15,70.13,3,201.45,Cancelado
+CUS-1218,2026-03-20,México,Google Search,Business,15,169.15,33.14,1,169.15,Activo
+CUS-1219,2026-02-11,México,Google Search,Pro,15,67.15,43.49,11,738.65,Activo
+CUS-1220,2026-01-16,Colombia,Google Search,Starter,10,26.1,53.57,11,287.1,Activo
+CUS-1221,2026-07-27,México,LinkedIn Orgánico,Starter,10,26.1,36.51,6,156.6,Activo
+CUS-1222,2026-11-07,México,Webinar,Starter,10,26.1,24.8,1,26.1,Cancelado
+CUS-1223,2026-07-09,Colombia,LinkedIn Orgánico,Starter,10,26.1,26.04,2,52.2,Activo
+CUS-1224,2026-01-26,México,Meta Ads,Pro,15,67.15,57.41,3,201.45,Cancelado
+CUS-1225,2026-06-10,México,LinkedIn Orgánico,Business,10,179.1,37.4,2,358.2,Activo
+CUS-1226,2026-07-21,Colombia,Webinar,Starter,0,29.0,14.0,10,290.0,Activo
+CUS-1227,2026-08-29,México,LinkedIn Orgánico,Starter,10,26.1,26.42,7,182.7,Activo
+CUS-1228,2026-07-07,México,LinkedIn Orgánico,Pro,10,71.1,33.96,9,639.9,Activo
+CUS-1229,2026-08-19,Argentina,Meta Ads,Business,0,199.0,79.02,2,398.0,Activo
+CUS-1230,2026-07-21,Colombia,Webinar,Pro,0,79.0,14.22,9,711.0,Activo
+CUS-1231,2026-07-25,Colombia,LinkedIn Orgánico,Starter,10,26.1,32.99,3,78.3,Activo
+CUS-1232,2026-11-07,Perú,LinkedIn Orgánico,Business,10,179.1,32.51,3,537.3,Cancelado
+CUS-1233,2026-06-03,Chile,Meta Ads,Pro,25,59.25,69.49,1,59.25,Activo
+CUS-1234,2026-07-08,Colombia,LinkedIn Orgánico,Starter,15,24.65,32.15,3,73.95,Cancelado
+CUS-1235,2026-01-14,Chile,Meta Ads,Pro,15,67.15,93.6,3,201.45,Cancelado
+CUS-1236,2026-09-03,México,Google Search,Pro,0,79.0,49.76,1,79.0,Cancelado
+CUS-1237,2026-01-17,Chile,Google Search,Starter,10,26.1,36.55,4,104.4,Activo
+CUS-1238,2026-07-30,Colombia,Google Search,Pro,15,67.15,50.0,3,201.45,Activo
+CUS-1239,2026-09-23,México,Meta Ads,Pro,25,59.25,71.27,2,118.5,Cancelado
+CUS-1240,2026-09-30,Colombia,Meta Ads,Pro,25,59.25,81.05,1,59.25,Cancelado
+CUS-1011,2026-07-22,Perú,Google Search,Starter,15,24.65,26.61,5,123.25,Activo
+CUS-1046,2026-04-25,México,LinkedIn Orgánico,Starter,10,26.1,50.52,9,234.9,Activo
+CUS-1089,2026-05-08,México,Referidos,Pro,0,79.0,21.44,7,553.0,Activo
+CUS-TEST-01,2026-05-14,México,Meta Ads,Pro,0,-999.0,0,0,-999.0,Prueba_Interna
+CUS-9991,2026-06-20,,Meta Ads,Starter,0,,64.5,1,,Cancelado
