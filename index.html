@@ -14,6 +14,22 @@
       <h1>SaaS LATAM <span>2026</span></h1>
     </header>
 
+    <section class="controls" aria-label="Datos y filtros">
+      <div class="control-row">
+        <button type="button" id="upload-csv" aria-describedby="csv-help">Subir CSV</button>
+        <input type="file" id="csv-file" accept=".csv,text/csv" hidden>
+        <button type="button" id="reset-example">Volver al ejemplo</button>
+      </div>
+      <p class="metric-detail" id="csv-help">Usa las columnas del CSV de ejemplo. El archivo se lee en este navegador.</p>
+      <p id="file-status" role="status"></p>
+      <div class="control-row">
+        <label for="country">País</label>
+        <select id="country" disabled></select>
+        <label for="plan">Plan</label>
+        <select id="plan" disabled></select>
+      </div>
+    </section>
+
     <section class="metric" aria-labelledby="metric-title">
       <h2 id="metric-title">Filas crudas</h2>
       <div role="status" aria-atomic="true">
@@ -22,7 +38,7 @@
       </div>
       <footer class="metric-source">
         <span>Fuente de datos</span>
-        <code>ventas_saas_latam_2026.csv</code>
+        <code id="source-name">ventas_saas_latam_2026.csv</code>
       </footer>
     </section>
     <section class="kpi-grid" id="sales-kpis" aria-label="Indicadores de ventas" hidden>
@@ -43,6 +59,11 @@
         <p class="metric-value" id="churn-rate"></p>
         <p class="metric-detail">Clientes cancelados sobre el total de clientes limpios.</p>
       </article>
+    </section>
+    <section class="channel-section" id="channel-section" aria-labelledby="channel-title" hidden>
+      <h2 id="channel-title">Rendimiento por canal de adquisición</h2>
+      <p class="metric-detail">Las barras de ingresos acumulados y CAC total comparten una escala en USD. El churn usa una escala de 0 a 100 %. El saldo es ingresos menos CAC.</p>
+      <div id="channel-chart"></div>
     </section>
     <noscript>Activa JavaScript para cargar el archivo CSV.</noscript>
   </main>

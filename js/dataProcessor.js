@@ -31,10 +31,7 @@ export function processSalesData(csv) {
 
   const cleanRows = [];
   const customerIds = new Set();
-  let discardedCount = 0;
-  let activeMrr = 0;
-  let totalCac = 0;
-  let cancelledCount = 0;
+  const discardedRows = [];
 
   for (const record of records) {
     const values = parseFields(record);
@@ -47,7 +44,7 @@ export function processSalesData(csv) {
           return !Number.isFinite(value) || value < 0;
         }) ||
         customerIds.has(row.id_cliente)) {
-      discardedCount += 1;
+      discardedRows.push({ pais: row.pais, plan: row.plan });
       continue;
     }
 
@@ -57,7 +54,20 @@ export function processSalesData(csv) {
 
     customerIds.add(row.id_cliente);
     cleanRows.push(row);
+  }
+
+  return { cleanRows, discardedRows, discardedCount: discardedRows.length, ...summarizeSales(cleanRows) };
+}
+
+export function summarizeSales(rows) {
+  let activeMrr = 0;
+  let totalCac = 0;
+  let cancelledCount = 0;
+  let revenue = 0;
+
+  for (const row of rows) {
     totalCac += row.cac_usd;
+    revenue += row.ingresos_acumulados_usd;
     if (row.estado === "Activo") {
       activeMrr += row.mrr_usd;
     } else {
@@ -65,10 +75,10 @@ export function processSalesData(csv) {
     }
   }
 
-  const cleanCount = cleanRows.length;
+  const cleanCount = rows.length;
   return {
-    cleanRows,
-    discardedCount,
+    revenue,
+    totalCac,
     activeMrr,
     averageCac: cleanCount ? totalCac / cleanCount : null,
     churnRate: cleanCount ? cancelledCount / cleanCount : null,
