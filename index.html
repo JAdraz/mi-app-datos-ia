@@ -4,14 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ventas SaaS LATAM 2026</title>
+  <script src="./js/theme.js"></script>
   <link rel="stylesheet" href="./css/styles.css">
   <script type="module" src="./js/main.js"></script>
 </head>
 <body>
   <main class="dashboard">
     <header class="dashboard-header">
-      <p class="section-label">Panel de ventas</p>
-      <h1>SaaS LATAM <span>2026</span></h1>
+      <div>
+        <p class="section-label">Panel de ventas</p>
+        <h1>SaaS LATAM <span>2026</span></h1>
+      </div>
+      <label class="control-row">Tema
+        <select id="theme">
+          <option value="dark">Oscuro</option>
+          <option value="light">Claro</option>
+        </select>
+      </label>
     </header>
 
     <section class="controls" aria-label="Datos y filtros">

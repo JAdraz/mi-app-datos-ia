@@ -2,10 +2,28 @@
   color-scheme: dark;
   font-family: system-ui, sans-serif;
   color: #f1f5f7;
-  background: #10161d;
+  background: var(--page);
+  --page: #10161d;
+  --surface: #17212b;
+  --loss: #ffb3aa;
+  --churn: #bdc6ff;
+  --track: #34434e;
   --border: #34434e;
   --muted: #aabac5;
   --accent: #7ce2ca;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #17212b;
+  --page: #fff;
+  --surface: #f6f9fb;
+  --border: #84949f;
+  --muted: #506372;
+  --accent: #006b58;
+  --loss: #ad392f;
+  --churn: #5350a8;
+  --track: #dce5eb;
 }
 
 body {
@@ -19,6 +37,11 @@ body {
 }
 
 .dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
   margin-bottom: 2rem;
   padding-bottom: 1.75rem;
   border-bottom: 1px solid var(--border);
@@ -51,7 +74,7 @@ h1 span {
   border: 1px solid var(--border);
   border-top: 2px solid var(--accent);
   border-radius: 0.75rem;
-  background: #17212b;
+  background: var(--surface);
 }
 
 .metric h2 {
@@ -122,7 +145,7 @@ select {
   padding: 0.45rem 0.8rem;
   border: 1px solid var(--border);
   border-radius: 0.45rem;
-  background: #17212b;
+  background: var(--surface);
   color: inherit;
   font: inherit;
 }
@@ -133,7 +156,7 @@ button {
 
 #upload-csv {
   background: var(--accent);
-  color: #10161d;
+  color: var(--page);
   font-weight: 650;
 }
 
@@ -153,7 +176,7 @@ button {
   padding: 1rem;
   border: 1px solid var(--border);
   border-radius: 0.75rem;
-  background: #17212b;
+  background: var(--surface);
   overflow-wrap: anywhere;
 }
 
@@ -167,7 +190,7 @@ button {
 }
 
 .channel-loss {
-  color: #ffb3aa;
+  color: var(--loss);
 }
 
 .chart-row {
@@ -185,7 +208,7 @@ button {
 }
 
 .chart-track {
-  background: #34434e;
+  background: var(--track);
 }
 
 .chart-bar.revenue {
@@ -193,11 +216,11 @@ button {
 }
 
 .chart-bar.cac {
-  background: #ffb3aa;
+  background: var(--loss);
 }
 
 .chart-bar.churn {
-  background: #bdc6ff;
+  background: var(--churn);
 }
 
 .chart-amount {
