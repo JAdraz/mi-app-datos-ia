@@ -90,3 +90,15 @@ h1 span {
 .metric-source code {
   overflow-wrap: anywhere;
 }
+
+.kpi-grid:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.kpi-grid .metric-value {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  overflow-wrap: anywhere;
+}
