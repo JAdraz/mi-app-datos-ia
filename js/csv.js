@@ -1,21 +1,22 @@
-export function countDataRows(csv) {
+export function* csvRecords(csv) {
   // Los campos entrecomillados pueden contener comas, comillas escapadas y saltos de línea.
   const recordTokens = /"(?:[^"]|"")*"|\r\n|[\r\n]|[^"\r\n]+|"/g;
   let recordStart = 0;
-  let records = 0;
 
   for (const token of csv.matchAll(recordTokens)) {
     if (token[0] === "\n" || token[0] === "\r" || token[0] === "\r\n") {
       if (csv.slice(recordStart, token.index).trim()) {
-        records += 1;
+        yield csv.slice(recordStart, token.index);
       }
       recordStart = token.index + token[0].length;
     }
   }
 
   if (csv.slice(recordStart).trim()) {
-    records += 1;
+    yield csv.slice(recordStart);
   }
+}
 
-  return Math.max(0, records - 1);
+export function countDataRows(csv) {
+  return Math.max(0, Array.from(csvRecords(csv)).length - 1);
 }
